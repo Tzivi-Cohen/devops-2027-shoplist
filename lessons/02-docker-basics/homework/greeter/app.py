@@ -1,5 +1,4 @@
-# Greeter: a tiny web service for the lesson 2 homework.
-# Reads the greeting from an environment variable, like the ShopList backend.
+
 import os
 from flask import Flask, jsonify
 
