@@ -23,3 +23,8 @@ node_modules/
 # Offline pip packages (copied from the teacher USB)
 wheels/
 dist/
+
+# Local NetFree CA certificates and local-only overrides (machine-specific)
+app/backend/certs/
+app/backend/root_ca_x2_bundle.crt
+docker/docker-compose.override.yml
