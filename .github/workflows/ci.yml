@@ -1,9 +1,10 @@
-# .github/workflows/ci.yml - stage 1: test only (lesson 8, demo 2)
+# .github/workflows/ci.yml - stage 1: test only
 
-name: ShopList CI Tests
+name: ShopList CI
 
 on:
-  push:      
+  push:
+    branches: [main]
 
 jobs:
   test:
